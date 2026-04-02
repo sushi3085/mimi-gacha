@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "mimi-gacha",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "9223dd8a-cc70-48f1-b419-140f6f5b5f59",
+			"database_name": "mimiGachaDB"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
